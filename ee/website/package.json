@@ -13,8 +13,8 @@
     "sync:logos": "node -e \"require('fs').cpSync('../../assets/connector-logos','public/logos',{recursive:true})\""
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.38.2",
-    "astro": "^6.0.1",
+    "@astrojs/starlight": "^0.41.1",
+    "astro": "^7.0.4",
     "sharp": "^0.34.2"
   }
 }
